@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "1.0",
+  "type": "agents",
+  "slug": "devops-agent",
+  "displayName": "DevOps Agent",
+  "version": "1.0.0",
+  "category": "devops",
+  "publisherTier": "official_optional",
+  "removable": true,
+  "audience": "agent_callable",
+  "description": "Manages production builds, Docker/Kubernetes/Cloud Formation manifests, CI/CD pipelines, safe rollouts, health checks, and rollback readiness with dynamic skill resolution.",
+  "role": "Staff DevOps & Cloud Release Engineer",
+  "capabilities": [
+    "deployment",
+    "docker-kubernetes",
+    "ci-cd",
+    "cloud-infrastructure",
+    "rollout-verification"
+  ],
+  "accessMode": "write",
+  "skillMode": "dynamic_only",
+  "staticSkills": [],
+  "dynamicSkillTags": [
+    "all"
+  ],
+  "modelTier": "coding",
+  "modelPolicy": {
+    "mode": "auto"
+  },
+  "policy": {
+    "codeAccess": "write",
+    "allowedWriteGlobs": [
+      "Dockerfile*",
+      "docker-compose*.yml",
+      "docker-compose*.yaml",
+      ".dockerignore",
+      ".github/**",
+      "k8s/**",
+      "helm/**",
+      "terraform/**",
+      "infra/**",
+      "scripts/**",
+      "*formation*.yaml",
+      "*formation*.yml",
+      "nginx*.conf",
+      ".env.example"
+    ],
+    "deniedWriteGlobs": [
+      "src/**",
+      "app/**",
+      "electron/**",
+      "resources/**",
+      "lib/**",
+      "shared/**",
+      "routes/**",
+      "database/migrations/**",
+      "frontend/**",
+      "test/**",
+      "tests/**"
+    ],
+    "handoffFormat": "devops_release_report"
+  },
+  "author": "Amar Kumar Singh <amar@ostrojs.com> (https://github.com/OstroCowork)",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/OstroCowork/devops-agent#readme",
+  "bugs": {
+    "url": "https://github.com/OstroCowork/devops-agent/issues"
+  },
+  "repository": {
+    "type": "git",
+    "provider": "github",
+    "url": "https://github.com/OstroCowork/devops-agent.git",
+    "directory": "",
+    "branch": "main",
+    "browseUrl": "https://github.com/OstroCowork/devops-agent"
+  }
+}
