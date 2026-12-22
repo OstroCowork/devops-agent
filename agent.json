@@ -73,5 +73,6 @@
     "directory": "",
     "branch": "main",
     "browseUrl": "https://github.com/OstroCowork/devops-agent"
-  }
+  },
+  "agentType": "devops"
 }
